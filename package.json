@@ -1,0 +1,39 @@
+{
+  "name": "claudeclap",
+  "version": "1.9.4",
+  "description": "El inicio de sesión definitivo para developers. Da dos palmadas y se abre Claude Code.",
+  "main": "main.js",
+  "bin": {
+    "claudeclap": "cli.js"
+  },
+  "scripts": {
+    "start": "electron .",
+    "postinstall": "node postinstall.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "clap",
+    "developer",
+    "productivity",
+    "electron"
+  ],
+  "author": "sergioramosv",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sergioramosv/ClaudeClap"
+  },
+  "files": [
+    "main.js",
+    "cli.js",
+    "preload.js",
+    "postinstall.js",
+    "config.json",
+    "renderer/"
+  ],
+  "dependencies": {
+    "electron": "^35.1.0",
+    "figlet": "^1.11.0"
+  }
+}

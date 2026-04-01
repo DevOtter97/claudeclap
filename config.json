@@ -1,0 +1,9 @@
+{
+  "threshold": 0.3,
+  "min_gap_ms": 100,
+  "max_gap_ms": 1500,
+  "app": "claude",
+  "app_path": "",
+  "youtube_url": "https://www.youtube.com/watch?v=qRrElw4TSB4",
+  "message": "Hola Claude, vamos a empezar a trabajar"
+}
